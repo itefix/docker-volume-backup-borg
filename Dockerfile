@@ -2,6 +2,8 @@ FROM alpine:latest
 
 ARG VERSION=0.0.0-dev
 LABEL org.opencontainers.image.version="${VERSION}"
+LABEL org.opencontainers.image.source="https://github.com/itefix/docker-volume-backup-borg"
+LABEL org.opencontainers.image.description="Back up Docker volumes to an encrypted BorgBackup repository"
 LABEL org.opencontainers.image.licenses="BSD-2-Clause"
 
 # Install borgbackup, docker CLI and sqlite (for consistent SQLite snapshots)
