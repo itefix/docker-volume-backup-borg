@@ -1,0 +1,11 @@
+# Environment variables
+.env
+
+# Borg repository
+borg-repo/
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
